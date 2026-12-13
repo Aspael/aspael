@@ -1,16 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="84" viewBox="0 0 840 84" role="img" aria-label="My Projects">
-<style>
-  .h1 { font: 900 34px Impact, 'Arial Black', sans-serif; letter-spacing: 5px; }
-  .h2 { font: 700 11px Consolas, Menlo, monospace; letter-spacing: 2px; }
-  .rgbR { animation: rgbR 3s steps(1) infinite; } .rgbC { animation: rgbC 3s steps(1) infinite; }
-  @keyframes rgbR { 0%,80%,100% { transform: translate(-2px,0); } 82% { transform: translate(-8px,1px); } 85% { transform: translate(4px,-1px); } }
-  @keyframes rgbC { 0%,80%,100% { transform: translate(2px,0); } 82% { transform: translate(9px,-1px); } 85% { transform: translate(-5px,1px); } }
-  .line { stroke-dasharray: 14 8; animation: march 1.2s linear infinite; }
-  @keyframes march { to { stroke-dashoffset: -44; } }
-</style>
-<text x="420" y="44" text-anchor="middle" class="h1 rgbR" fill="#FF2E88">MY PROJECTS</text>
-<text x="420" y="44" text-anchor="middle" class="h1 rgbC" fill="#00E5FF" opacity=".7">MY PROJECTS</text>
-<text x="420" y="44" text-anchor="middle" class="h1" fill="#F5F5F5">MY PROJECTS</text>
-<text x="420" y="68" text-anchor="middle" class="h2" fill="#8A8A9C">// CLICK A CASE FILE TO OPEN THE REPOSITORY</text>
-<line class="line" x1="20" y1="78" x2="820" y2="78" stroke="#FF2E88" stroke-width="2"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="84" viewBox="0 0 840 84" role="img" aria-label="My Projects"><style>.h1{font:900 34px Impact,'Arial Black',sans-serif;letter-spacing:5px}.h2{font:700 11px Consolas,Menlo,monospace;letter-spacing:2px}.rgbR{animation:rgbR 3s steps(1) infinite}.rgbC{animation:rgbC 3s steps(1) infinite}@keyframes rgbR{0%,80%,100%{transform:translate(-2px,0)}82%{transform:translate(-8px,1px)}85%{transform:translate(4px,-1px)}}@keyframes rgbC{0%,80%,100%{transform:translate(2px,0)}82%{transform:translate(9px,-1px)}85%{transform:translate(-5px,1px)}}@keyframes march{to{stroke-dashoffset:-44}}</style><text x="420" y="44" text-anchor="middle" class="h1 rgbR" fill="#FF2E88">MY PROJECTS</text><text x="420" y="44" text-anchor="middle" class="h1 rgbC" fill="#00E5FF" opacity=".7">MY PROJECTS</text><text x="420" y="44" text-anchor="middle" class="h1" fill="#F5F5F5">MY PROJECTS</text><line x1="20" y1="70" x2="820" y2="70" stroke="#FF2E88" stroke-opacity=".5" stroke-width="2"/></svg>
