@@ -134,4 +134,4 @@ const george = {
 <br>
 
 <a id="roster"></a>
-<p align="center"><img src="./assets/profile/class-roster.svg" width="840" alt="Class Roster — chibi student cards" /></p>
+<p align="center"><img src="./assets/profile/class-roster.svg" width="840" alt="My Dream First Job — chibi dev team cards" /></p>
