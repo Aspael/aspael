@@ -1,31 +1,6 @@
 <a id="top"></a>
-
-<div align="center">
-  <img src="./assets/gifs/monokuma-city.gif" width="100%" alt="Monokumas dancing in a red city" />
-</div>
-
-<p align="center"><img src="./assets/profile/nameplate.svg" width="840" alt="George Lucas — Ultimate AI Developer" /></p>
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Bebas+Neue&size=28&duration=2800&pause=900&color=FF2E88&center=true&vCenter=true&width=780&lines=Ultimate+AI+Developer;LLMs%2C+agents+and+RAG;Puhuhu...+Let+the+Class+Trial+begin!;Your+argument+has+a+bug.+I'll+shoot+it+down!" alt="Typing SVG" />
-</div>
-
-<div align="center">
-  <a href="https://github.com/Aspael?tab=followers">
-    <img alt="Followers" src="https://img.shields.io/github/followers/Aspael?label=Followers&style=for-the-badge&logo=github&logoColor=white&color=FF2E88&labelColor=0D0D0D" />
-  </a>
-  <a href="https://github.com/Aspael?tab=repositories">
-    <img alt="Stars" src="https://img.shields.io/github/stars/Aspael?label=Hope&style=for-the-badge&logo=starship&logoColor=white&color=FF2E88&labelColor=0D0D0D" />
-  </a>
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Aspael&label=Despair+Level&color=FF2E88&style=for-the-badge&labelColor=0D0D0D" />
-</div>
-
-<br>
-<p align="center"><img src="./assets/profile/divider.svg" width="840" alt="" /></p>
-<br>
-
 <a id="profile"></a>
-<p align="center"><img src="./assets/profile/profile-terminal.svg" width="840" alt="Developer Profile — glitch terminal and danmaku animation" /></p>
+<p align="center"><img src="./assets/profile/profile-terminal.svg" width="840" alt="Developer Profile — glitch terminal and Chiaki chibi animation" /></p>
 
 <table align="center">
   <tr>
