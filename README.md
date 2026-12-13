@@ -69,30 +69,6 @@ const george = {
 <p align="center"><img src="./assets/profile/divider.svg" width="840" alt="" /></p>
 <br>
 
-<a id="debate"></a>
-<h3 align="center">☾ Nonstop Debate</h3>
-
-<p align="center"><img src="./assets/profile/nonstop-debate.svg" width="840" alt="Nonstop Debate: 'The model never hallucinates!' shot down with a Truth Bullet — BREAK!!" /></p>
-
-<table align="center">
-  <tr>
-    <td width="260" align="center">
-      <img src="./assets/gifs/hajime-objection.gif" width="240" alt="Hajime pointing — objection" />
-    </td>
-    <td width="560">
-
-> **"No, that's wrong!"**
->
-> Code is never finished, it only gets better. What you see here is built with **practice**, **curiosity**, and **persistence**.
-
-</td>
-  </tr>
-</table>
-
-<br>
-<p align="center"><img src="./assets/profile/divider.svg" width="840" alt="" /></p>
-<br>
-
 <a id="bullets"></a>
 <h3 align="center">✧ Truth Bullets</h3>
 <p align="center"><sub>Evidence collected during the investigation. Loaded and ready to fire.</sub></p>
