@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="240" viewBox="0 0 410 240" role="img" aria-label="Name: George Lucas. Talent: AI Developer. Likes: well-crafted prompts, grounded answers, clean commits. Dislikes: hallucinations, unevaluated models, context overflow.">
+<style>
+  .label { font: 800 10px 'Arial Black', Impact, sans-serif; letter-spacing: 1.5px; fill: #0D0D0D; }
+  .val { font: 700 15px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #F5F5F5; }
+  .jp { font: 700 12px 'Yu Gothic', 'Meiryo', 'Noto Sans JP', sans-serif; fill: #FF2E88; }
+  .chip { font: 700 10px Consolas, Menlo, monospace; }
+  .head { font: 700 10px Consolas, Menlo, monospace; letter-spacing: 2px; fill: #8A8A9C; }
+  .row { animation: rowIn 12s cubic-bezier(.2,.9,.2,1) infinite both; }
+  @keyframes rowIn { 0% { opacity: 0; transform: translateX(-14px); } 5% { opacity: 1; transform: translateX(0); } 90% { opacity: 1; transform: translateX(0); } 96%, 100% { opacity: 0; transform: translateX(0); } }
+  .pop { animation: pop 12s cubic-bezier(.2,.9,.3,1.4) infinite both; transform-box: fill-box; transform-origin: center; }
+  @keyframes pop { 0% { opacity: 0; transform: scale(.4); } 4% { opacity: 1; transform: scale(1); } 90% { opacity: 1; transform: scale(1); } 96%, 100% { opacity: 0; } }
+  .border { stroke-dasharray: 14 8; animation: march 1.2s linear infinite; }
+  @keyframes march { to { stroke-dashoffset: -44; } }
+  .scan { animation: scan 3.2s ease-in-out infinite; }
+  @keyframes scan { 0% { transform: translateY(0); opacity: 0; } 10% { opacity: 1; } 90% { opacity: 1; } 100% { transform: translateY(180px); opacity: 0; } }
+  .cursor { animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  .dot { animation: dot 1.6s ease-in-out infinite; }
+  @keyframes dot { 0%,100% { opacity: .3; } 50% { opacity: 1; } }
+</style>
+<defs>
+  <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#FF2E88" stroke-opacity=".07"/></pattern>
+  <linearGradient id="scanG" x1="0" x2="1"><stop offset="0" stop-color="#FF2E88" stop-opacity="0"/><stop offset=".5" stop-color="#FF2E88" stop-opacity=".16"/><stop offset="1" stop-color="#FF2E88" stop-opacity="0"/></linearGradient>
+  <clipPath id="card"><rect x="3" y="3" width="404" height="234" rx="10"/></clipPath>
+</defs>
+<rect x="3" y="3" width="404" height="234" rx="10" fill="#0D0D0D"/>
+<rect x="3" y="3" width="404" height="234" rx="10" fill="url(#grid)"/>
+<g clip-path="url(#card)"><rect class="scan" x="3" y="34" width="404" height="26" fill="url(#scanG)"/></g>
+<rect class="border" x="3" y="3" width="404" height="234" rx="10" fill="none" stroke="#FF2E88" stroke-width="2"/>
+
+<circle class="dot" cx="20" cy="21" r="4" fill="#39FF88"/>
+<text x="32" y="25" class="head">PLAYER DATA · GEORGE.EXE</text>
+<text x="392" y="25" text-anchor="end" class="head" fill="#FF2E88">P1</text>
+<line x1="14" y1="36" x2="396" y2="36" stroke="#FF2E88" stroke-opacity=".35"/>
+
+
+  <g class="row" style="animation-delay:0.2s">
+    <rect x="18" y="49" width="80" height="18" rx="3" fill="#FF2E88"/>
+    <text x="58" y="62" text-anchor="middle" class="label">NAME</text>
+    <text x="112" y="62" class="val">George Lucas</text><rect class="cursor" x="216" y="49" width="8" height="16" fill="#FF2E88"/>
+  </g>
+
+  <g class="row" style="animation-delay:0.6s">
+    <rect x="18" y="83" width="80" height="18" rx="3" fill="#FF2E88"/>
+    <text x="58" y="96" text-anchor="middle" class="label">TALENT</text>
+    <text x="112" y="96" class="val">AI Developer</text><text x="216" y="96" class="jp">超高校級</text>
+  </g>
+
+  <g class="row" style="animation-delay:1s">
+    <rect x="18" y="119" width="80" height="18" rx="3" fill="#FF2E88"/>
+    <text x="58" y="132" text-anchor="middle" class="label">LIKES</text>
+    
+  </g>
+<g class="pop" style="animation-delay:1.20s">
+      <rect x="112" y="119" width="144" height="19" rx="9.5" fill="#39FF88" fill-opacity=".12" stroke="#39FF88" stroke-opacity=".8"/>
+      <text x="122" y="133" class="chip" fill="#39FF88">+ well-crafted prompts</text></g><g class="pop" style="animation-delay:1.45s">
+      <rect x="262" y="119" width="120" height="19" rx="9.5" fill="#39FF88" fill-opacity=".12" stroke="#39FF88" stroke-opacity=".8"/>
+      <text x="272" y="133" class="chip" fill="#39FF88">+ grounded answers</text></g><g class="pop" style="animation-delay:1.70s">
+      <rect x="112" y="143" width="101" height="19" rx="9.5" fill="#39FF88" fill-opacity=".12" stroke="#39FF88" stroke-opacity=".8"/>
+      <text x="122" y="157" class="chip" fill="#39FF88">+ clean commits</text></g>
+
+  <g class="row" style="animation-delay:2s">
+    <rect x="18" y="177" width="80" height="18" rx="3" fill="#FF2E88"/>
+    <text x="58" y="190" text-anchor="middle" class="label">DISLIKES</text>
+    
+  </g>
+<g class="pop" style="animation-delay:2.20s">
+      <rect x="112" y="177" width="107" height="19" rx="9.5" fill="#FF2E88" fill-opacity=".12" stroke="#FF2E88" stroke-opacity=".8"/>
+      <text x="122" y="191" class="chip" fill="#FF2E88">x hallucinations</text></g><g class="pop" style="animation-delay:2.45s">
+      <rect x="225" y="177" width="132" height="19" rx="9.5" fill="#FF2E88" fill-opacity=".12" stroke="#FF2E88" stroke-opacity=".8"/>
+      <text x="235" y="191" class="chip" fill="#FF2E88">x unevaluated models</text></g><g class="pop" style="animation-delay:2.70s">
+      <rect x="112" y="201" width="120" height="19" rx="9.5" fill="#FF2E88" fill-opacity=".12" stroke="#FF2E88" stroke-opacity=".8"/>
+      <text x="122" y="215" class="chip" fill="#FF2E88">x context overflow</text></g>
+</svg>

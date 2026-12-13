@@ -2,24 +2,10 @@
 <a id="profile"></a>
 <p align="center"><img src="./assets/profile/profile-terminal.svg" width="840" alt="Developer Profile — glitch terminal and Chiaki chibi animation" /></p>
 
-<table align="center">
-  <tr>
-    <td width="300" align="center">
-      <img src="./assets/gifs/nagito-hope.gif" width="280" alt="Nagito Komaeda" />
-    </td>
-    <td width="520">
-
-| | |
-|---|---|
-| **Name** | George Lucas |
-| **Ultimate Talent** | 超高校級の **AI Developer** |
-| **Class** | Systems Analysis & Development |
-| **Likes** | Well-crafted prompts, grounded answers, clean commits |
-| **Dislikes** | Hallucinations, unevaluated models, context overflow |
-
-</td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/gifs/nagito-hope.gif" width="410" height="240" alt="Nagito Komaeda" />
+  <img src="./assets/profile/profile-info.svg" width="410" alt="Name: George Lucas · Talent: AI Developer · Likes and dislikes" />
+</div>
 
 <div align="justify">
 
@@ -30,15 +16,6 @@ I've been working on LLM-powered applications, AI agents, RAG pipelines, and pro
 My experience ranges from integrating LLM APIs and building retrieval with vector databases to orchestrating agents and serving models behind scalable services, always with a focus on **best practices**, **clean code**, and **evaluations before confidence**.
 
 </div>
-
-```ts
-const george = {
-  ultimateTalent: "AI Developer",
-  focus: ["LLM applications", "AI agents", "RAG", "prompt & context engineering"],
-  weapon: "truth bullets (a.k.a. evals, traces and benchmarks)",
-  motto: "Hope is a model that knows when it doesn't know.",
-};
-```
 
 <br>
 <p align="center"><img src="./assets/profile/divider.svg" width="840" alt="" /></p>
