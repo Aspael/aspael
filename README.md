@@ -79,11 +79,24 @@ const george = {
 <br>
 
 <a id="projects"></a>
-<p align="center">
-  <a href="https://github.com/Aspael?tab=repositories" target="_blank"><img src="./assets/profile/projects-board.svg" width="840" alt="My Projects — animated case file board" /></a>
-</p>
+<p align="center"><img src="./assets/projects/header.svg" width="840" alt="My Projects" /></p>
 
-<p align="center"><sub><a href="https://github.com/Aspael/Neurix">Neurix</a> · <a href="https://github.com/Aspael/SteamMLChain">SteamMLChain</a> · <a href="https://github.com/Aspael/ML-STEAMCOST">ML STEAMCOST</a> · <a href="https://github.com/Aspael/Bookmarkk">Bookmarkk</a> · <a href="https://github.com/Aspael/rpa-portal-transparencia">RPA Portal Transparência</a> · <a href="https://github.com/Aspael/between-them-entre-eles-">Between Them</a> · <a href="https://github.com/Aspael/web-doctor">Web Doctor</a> · <a href="https://github.com/Aspael/DATA-VALIDATION-API">Data Validation API</a> · <a href="https://github.com/Aspael/DETECTOR_PHISHING">Phishing Detector</a> · <a href="https://github.com/Aspael/NEAR-ml-etl">NEAR ML ETL</a> · <a href="https://github.com/Aspael/NOTA-FISCAL_AUTOMA-O">Nota Fiscal Automation</a> · <a href="https://github.com/Aspael/repo-testers">Repo Testers</a> · <a href="https://github.com/Aspael/enem_bahia_analise-de-dados">ENEM Bahia</a> · <a href="https://github.com/Aspael/GrammatikLint">GrammatikLint</a> · <a href="https://github.com/Aspael/SOLID">SOLID</a></sub></p>
+<div align="center">
+  <a href="https://github.com/Aspael/Neurix" target="_blank"><img src="./assets/projects/neurix.svg" width="410" alt="NEURIX" /></a>
+  <a href="https://github.com/Aspael/SteamMLChain" target="_blank"><img src="./assets/projects/steam-ml-chain.svg" width="410" alt="STEAM ML CHAIN" /></a>
+  <br>
+  <a href="https://github.com/Aspael/ML-STEAMCOST" target="_blank"><img src="./assets/projects/ml-steamcost.svg" width="410" alt="ML STEAMCOST" /></a>
+  <a href="https://github.com/Aspael/Bookmarkk" target="_blank"><img src="./assets/projects/bookmarkk.svg" width="410" alt="BOOKMARKK" /></a>
+  <br>
+  <a href="https://github.com/Aspael/rpa-portal-transparencia" target="_blank"><img src="./assets/projects/rpa-portal-transparencia.svg" width="410" alt="RPA PORTAL TRANSPARÊNCIA" /></a>
+  <a href="https://github.com/Aspael/between-them-entre-eles-" target="_blank"><img src="./assets/projects/between-them.svg" width="410" alt="BETWEEN THEM" /></a>
+  <br>
+  <a href="https://github.com/Aspael/web-doctor" target="_blank"><img src="./assets/projects/web-doctor.svg" width="410" alt="WEB DOCTOR" /></a>
+  <a href="https://github.com/Aspael/DATA-VALIDATION-API" target="_blank"><img src="./assets/projects/data-validation-api.svg" width="410" alt="DATA VALIDATION API" /></a>
+  <br>
+  <a href="https://github.com/Aspael/DETECTOR_PHISHING" target="_blank"><img src="./assets/projects/detector-phishing.svg" width="410" alt="PHISHING DETECTOR" /></a>
+  <a href="https://github.com/Aspael?tab=repositories" target="_blank"><img src="./assets/projects/all-repos.svg" width="410" alt="ALL REPOSITORIES" /></a>
+</div>
 
 <br>
 <p align="center"><img src="./assets/profile/divider.svg" width="840" alt="" /></p>
