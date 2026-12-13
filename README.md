@@ -152,3 +152,10 @@ const george = {
   <br>
   <a href="https://github.com/Aspael?tab=repositories" target="_blank"><img src="./assets/projects/all-repos.svg" width="410" alt="All repositories" /></a>
 </div>
+
+<br>
+<p align="center"><img src="./assets/profile/divider.svg" width="840" alt="" /></p>
+<br>
+
+<a id="roster"></a>
+<p align="center"><img src="./assets/profile/class-roster.svg" width="840" alt="Class Roster — chibi student cards" /></p>
