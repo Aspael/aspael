@@ -1,13 +1,6 @@
 <a id="top"></a>
 
 <div align="center">
-  <a href="#profile"><img src="https://img.shields.io/badge/developer_profile-FF2E88?style=flat&labelColor=0D0D0D" /></a>
-  <a href="#debate"><img src="https://img.shields.io/badge/nonstop_debate-FF2E88?style=flat&labelColor=0D0D0D" /></a>
-  <a href="#bullets"><img src="https://img.shields.io/badge/truth_bullets-FF2E88?style=flat&labelColor=0D0D0D" /></a>
-  <a href="#projects"><img src="https://img.shields.io/badge/my_projects-FF2E88?style=flat&labelColor=0D0D0D" /></a>
-</div>
-
-<div align="center">
   <img src="./assets/gifs/monokuma-city.gif" width="100%" alt="Monokumas dancing in a red city" />
 </div>
 
