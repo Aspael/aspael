@@ -3,19 +3,11 @@
 <p align="center"><img src="./assets/profile/profile-terminal.svg" width="840" alt="Developer Profile — glitch terminal and Chiaki chibi animation" /></p>
 
 <div align="center">
-  <img src="./assets/gifs/nagito-hope.gif" width="410" height="240" alt="Nagito Komaeda" />
+  <img src="./assets/profile/profile-photo.svg" width="410" alt="Chibi with glasses: well, actually... that's a hallucination" />
   <img src="./assets/profile/profile-info.svg" width="410" alt="Name: George Lucas · Talent: AI Developer · Likes and dislikes" />
 </div>
 
-<div align="justify">
-
-Hi! I'm **George**, graduated in **Systems Analysis and Development**. My journey in tech is driven by technical curiosity and the desire to build software that can think alongside people. Right now, my main focus is **AI Development** and the **LLM** ecosystem, where reasoning, context, and reliability are essential.
-
-I've been working on LLM-powered applications, AI agents, RAG pipelines, and prompt and context engineering that turn raw models into useful, trustworthy tools. I believe a great AI product is not just a clever model, but solid engineering around it: good data, clear evaluation, and careful integration.
-
-My experience ranges from integrating LLM APIs and building retrieval with vector databases to orchestrating agents and serving models behind scalable services, always with a focus on **best practices**, **clean code**, and **evaluations before confidence**.
-
-</div>
+<p align="center"><img src="./assets/profile/about.svg" width="840" alt="Hi, I'm George. Who I am, what I build and how I work." /></p>
 
 <br>
 <p align="center"><img src="./assets/profile/divider.svg" width="840" alt="" /></p>
