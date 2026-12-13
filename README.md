@@ -5,8 +5,6 @@
   <a href="#debate"><img src="https://img.shields.io/badge/nonstop_debate-FF2E88?style=flat&labelColor=0D0D0D" /></a>
   <a href="#bullets"><img src="https://img.shields.io/badge/truth_bullets-FF2E88?style=flat&labelColor=0D0D0D" /></a>
   <a href="#projects"><img src="https://img.shields.io/badge/my_projects-FF2E88?style=flat&labelColor=0D0D0D" /></a>
-  <a href="#trial"><img src="https://img.shields.io/badge/class_trial-FF2E88?style=flat&labelColor=0D0D0D" /></a>
-  <a href="#contact"><img src="https://img.shields.io/badge/contact-FF2E88?style=flat&labelColor=0D0D0D" /></a>
 </div>
 
 <div align="center">
@@ -34,12 +32,12 @@
 <br>
 
 <a id="profile"></a>
-<h3 align="center">✦  DEVELOPER Profile — ULTIMATE PROGRAMMER</h3>
+<p align="center"><img src="./assets/profile/profile-terminal.svg" width="840" alt="Developer Profile — glitch terminal and danmaku animation" /></p>
 
 <table align="center">
   <tr>
     <td width="300" align="center">
-      <img src="./assets/gifs/makoto-naegi.gif" width="280" alt="Makoto Naegi" />
+      <img src="./assets/gifs/nagito-hope.gif" width="280" alt="Nagito Komaeda" />
     </td>
     <td width="520">
 
@@ -48,9 +46,8 @@
 | **Name** | George Lucas |
 | **Ultimate Talent** | 超高校級の **AI Developer** |
 | **Class** | Systems Analysis & Development |
-| **Likes** | Well-crafted prompts, grounded answers, quiet nights |
+| **Likes** | Well-crafted prompts, grounded answers, clean commits |
 | **Dislikes** | Hallucinations, unevaluated models, context overflow |
-| **Despair Rank** | ★★★★★ |
 
 </td>
   </tr>
@@ -64,8 +61,6 @@ I've been working on LLM-powered applications, AI agents, RAG pipelines, and pro
 
 My experience ranges from integrating LLM APIs and building retrieval with vector databases to orchestrating agents and serving models behind scalable services, always with a focus on **best practices**, **clean code**, and **evaluations before confidence**.
 
-Like an owl, I do my best work in the quiet of the night. 🦉
-
 </div>
 
 ```ts
@@ -74,7 +69,6 @@ const george = {
   focus: ["LLM applications", "AI agents", "RAG", "prompt & context engineering"],
   weapon: "truth bullets (a.k.a. evals, traces and benchmarks)",
   motto: "Hope is a model that knows when it doesn't know.",
-  activeHours: "when Monokuma's night-time announcement plays",
 };
 ```
 
@@ -164,91 +158,4 @@ const george = {
   <a href="https://github.com/Aspael/SOLID" target="_blank"><img src="./assets/projects/solid.svg" width="410" alt="SOLID" /></a>
   <br>
   <a href="https://github.com/Aspael?tab=repositories" target="_blank"><img src="./assets/projects/all-repos.svg" width="410" alt="All repositories" /></a>
-</div>
-
-<br>
-<p align="center"><img src="./assets/profile/divider.svg" width="840" alt="" /></p>
-<br>
-
-<a id="trial"></a>
-<h3 align="center">✦ Class Trial Results</h3>
-<p align="center"><sub>The Monokuma File has been updated.</sub></p>
-
-<div align="center">
-  <img src="./assets/gifs/monokuma-throne.gif" height="230" alt="Monokuma on his throne" />
-  <img src="./assets/gifs/junko-monokuma.gif" height="230" alt="Junko Enoshima holding Monokuma" />
-  <br>
-  <sub><i>The mastermind is always watching your commits.</i></sub>
-  <br><br>
-  <img src="https://count.getloli.com/get/@Aspael?theme=moebooru" alt="Moe Counter" />
-  <br><br>
-  <img src="https://github-readme-stats.vercel.app/api?username=Aspael&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=FF2E88&icon_color=FF2E88&text_color=FFFFFF&custom_title=Monokuma%20File%20%231&locale=en" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aspael&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=FF2E88&text_color=FFFFFF&custom_title=Weapon%20of%20Choice&langs_count=8" height="170" />
-  <br>
-  <img src="https://streak-stats.demolab.com?user=Aspael&hide_border=true&background=0D0D0D&ring=FF2E88&fire=FF2E88&currStreakLabel=FF2E88&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA&stroke=FF2E88" width="600" />
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Aspael/aspael/output/monokuma-snake-dark.svg" width="100%" alt="Contribution graph being eaten" />
-</div>
-
-<br>
-<p align="center"><img src="./assets/profile/divider.svg" width="840" alt="" /></p>
-<br>
-
-<h3 align="center">♡ Hope vs. Despair</h3>
-
-<table align="center">
-  <tr>
-    <th width="420">✦ HOPE</th>
-    <th width="420">✦ DESPAIR</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="./assets/gifs/nagito-hope.gif" width="400" alt="Nagito Komaeda — hope" /></td>
-    <td align="center"><img src="./assets/gifs/junko-despair.gif" width="400" alt="Junko Enoshima — despair" /></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="./assets/gifs/makoto-shocked.gif" width="400" alt="Makoto Naegi shocked" /><br><sub>Me reading the model's output in production...</sub></td>
-    <td align="center"><img src="./assets/gifs/despair-glitch.gif" width="400" alt="Despair glitch" /><br><sub>...and finding a confident hallucination.</sub></td>
-  </tr>
-</table>
-
-<p align="center"><sub><i>"Hope is a model grounded in good context. Despair is a confident hallucination in production."</i></sub></p>
-
-<br>
-<p align="center"><img src="./assets/profile/divider.svg" width="840" alt="" /></p>
-<br>
-
-<a id="contact"></a>
-<h3 align="center">✧ Connect With Me</h3>
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/george-lucas-leitao/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-FF2E88?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D0D0D" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Aspael" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-0D0D0D?style=for-the-badge&logo=github&logoColor=FF2E88" alt="GitHub" />
-  </a>
-</div>
-
-<br>
-
-<div align="center">
-  <img src="./assets/gifs/chiaki-nanami.gif" width="360" alt="Chiaki Nanami smiling" />
-  <br>
-  <sub><b>Thanks for visiting... let's play again sometime, okay?</b></sub>
-</div>
-
-<br>
-
-<div align="right">
-  <a href="#top">
-    <img src="https://img.shields.io/badge/Back_to_Top-%E2%86%A1-FF2E88?style=flat&labelColor=0D0D0D" />
-  </a>
-</div>
-
-<div align="center">
-  <img width="100%" alt="footer wave" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,100:FF2E88&height=100&section=footer" />
 </div>
