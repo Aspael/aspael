@@ -21,35 +21,8 @@ My experience ranges from integrating LLM APIs and building retrieval with vecto
 <p align="center"><img src="./assets/profile/divider.svg" width="840" alt="" /></p>
 <br>
 
-<a id="bullets"></a>
-<h3 align="center">✧ Truth Bullets</h3>
-<p align="center"><sub>Evidence collected during the investigation. Loaded and ready to fire.</sub></p>
-
-<div align="center">
-
-**AI & LLMs**
-<br>
-<img src="https://img.shields.io/badge/Python-FF2E88?style=flat&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/LLMs-0D0D0D?style=flat&logo=openai&logoColor=FF2E88" />
-<img src="https://img.shields.io/badge/AI_Agents-FF2E88?style=flat&logo=robotframework&logoColor=white" />
-<img src="https://img.shields.io/badge/RAG-0D0D0D?style=flat&logo=readthedocs&logoColor=FF2E88" />
-<img src="https://img.shields.io/badge/Prompt_Engineering-FF2E88?style=flat&logo=gitbook&logoColor=white" />
-<img src="https://img.shields.io/badge/LangChain-0D0D0D?style=flat&logo=langchain&logoColor=FF2E88" />
-<img src="https://img.shields.io/badge/Hugging_Face-FF2E88?style=flat&logo=huggingface&logoColor=white" />
-<img src="https://img.shields.io/badge/PyTorch-0D0D0D?style=flat&logo=pytorch&logoColor=FF2E88" />
-
-<br>
-
-**Serving & Tooling**
-<br>
-<img src="https://img.shields.io/badge/FastAPI-FF2E88?style=flat&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Vector_DBs-0D0D0D?style=flat&logo=databricks&logoColor=FF2E88" />
-<img src="https://img.shields.io/badge/Jupyter-FF2E88?style=flat&logo=jupyter&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-0D0D0D?style=flat&logo=docker&logoColor=FF2E88" />
-<img src="https://img.shields.io/badge/Git-FF2E88?style=flat&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-0D0D0D?style=flat&logo=linux&logoColor=FF2E88" />
-
-</div>
+<a id="skills"></a>
+<p align="center"><img src="./assets/profile/skills.svg" width="840" alt="Skills: Python, LLMs, AI Agents, RAG, Prompt Engineering, LangChain, Hugging Face, PyTorch, FastAPI, Vector DBs, Jupyter, Docker, Git, Linux" /></p>
 
 <br>
 <p align="center"><img src="./assets/profile/divider.svg" width="840" alt="" /></p>
